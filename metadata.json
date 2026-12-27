@@ -1,0 +1,6 @@
+{
+  "name": "LSPD-LD | MILITARY MANAGEMENT SYSTEM",
+  "description": "البرنامج العسكري الإداري التفاعلي لقطاع شرطة لوس سانتوس LSPD-LD مع نظام صلاحيات مرتبط بالرتب وخريطة بلاغات GTA V مباشرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
